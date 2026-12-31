@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <b>Stream at up to 320 kbps in Echo Music, using your own Cloudflare Worker.</b>
+  <b>Stream at up to 320 kbps in Bitchord, using your own Cloudflare Worker.</b>
 </p>
 
 
