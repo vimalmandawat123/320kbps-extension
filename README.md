@@ -6,12 +6,7 @@
   <b>Stream at up to 320 kbps in Echo Music, using your own Cloudflare Worker.</b>
 </p>
 
-<p align="center">
-  <a href="https://github.com/EchoMusicApp/Echo-Music">Echo Music</a> ·
-  <a href="https://github.com/EchoMusicApp/Desktop">Desktop</a> ·
-  <a href="https://discord.gg/Xt5hgsJJuA">Discord</a> ·
-  <a href="https://support.iad1tya.cyou">Support</a>
-</p>
+
 
 
 ---
@@ -27,7 +22,7 @@
 
 ## Overview
 
-Connect JioSaavn to Echo Music using your own Cloudflare Worker and enjoy audio at up to **320 kbps**, where available. No API key is required.
+Connect JioSaavn to Bitchord using your own Cloudflare Worker and enjoy audio at up to **320 kbps**, where available. No API key is required.
 
 ---
 
@@ -88,7 +83,7 @@ That's it. Search for a song and enjoy audio at up to **320 kbps**. Tracks witho
 ---
 
 ## Credits and License
-
+[Vimal](https://www.instagram.com/vimal_.meena?cnvx=MW0xMTlqMWJlYjF2bQ==).
 
 Based on [JioSaavn API, adapted for Echo Music and Cloudflare Workers. This is an unofficial JioSaavn extension; Cloudflare usage limits apply.
 
