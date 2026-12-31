@@ -71,10 +71,9 @@ Use your own deployment's base URL. Do not add `/docs`, `/search`, or a song lin
 ### 3. Add the Server in Echo Music
 
 
-1. Open **Echo Music**.
-2. Go to **Profile / Settings**, then **Extension**.
-3. Select **Add Custom Server**.
-4. In **Name**, enter any name you like, such as `Saavn`.
+1. Open **Bitchord**.
+2. Go to **Profile / Settings**, then **Sources**.
+3. Select **Add an addon**.
 5. In **Server URL**, paste the URL copied from your Cloudflare deployment.
 6. Save the server and enable it if prompted.
 
@@ -84,7 +83,6 @@ That's it. Search for a song and enjoy audio at up to **320 kbps**. Tracks witho
 
 ## Community
 
-- **Discord**: [Join the Echo Music Discord server](https://discord.gg/Xt5hgsJJuA) for support and discussion.
 - **Bugs & features**: open an issue in this repository, following its template.
 
 ---
@@ -92,6 +90,6 @@ That's it. Search for a song and enjoy audio at up to **320 kbps**. Tracks witho
 ## Credits and License
 
 
-Based on [JioSaavn API by Sumit Kolhe](https://github.com/sumitkolhe/jiosaavn-api), adapted for Echo Music and Cloudflare Workers. This is an unofficial JioSaavn extension; Cloudflare usage limits apply.
+Based on [JioSaavn API, adapted for Echo Music and Cloudflare Workers. This is an unofficial JioSaavn extension; Cloudflare usage limits apply.
 
 Licensed under [MIT](LICENSE).
