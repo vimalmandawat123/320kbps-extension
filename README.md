@@ -68,7 +68,7 @@ You will need a [Cloudflare account](https://dash.cloudflare.com/sign-up) and a 
 
 Use your own deployment's base URL. Do not add `/docs`, `/search`, or a song link.
 
-### 3. Add the Server in Echo Music
+### 3. Add the Server in Bitchord
 
 
 1. Open **Bitchord**.
